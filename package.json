@@ -87,7 +87,7 @@
     "vscode-jsonrpc": "^8.2.1",
     "vscode-languageserver-types": "^3.17.5",
     "wrap-ansi": "^10.0.0",
-    "ws": "^8.20.0",
+    "ws": "^8.23.1",
     "xss": "^1.0.15",
     "yaml": "^2.8.3",
     "zod": "^4.3.6"
