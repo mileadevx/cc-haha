@@ -63,7 +63,7 @@
     "indent-string": "^5.0.0",
     "ink": "^6.8.0",
     "jsonc-parser": "^3.3.1",
-    "lodash-es": "^4.17.23",
+    "lodash-es": "^4.18.1",
     "lru-cache": "^11.2.7",
     "marked": "^17.0.5",
     "medium-zoom": "^1.1.0",
