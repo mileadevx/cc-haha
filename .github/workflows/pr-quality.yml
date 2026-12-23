@@ -15,7 +15,7 @@ concurrency:
 jobs:
   change-policy:
     name: change-policy
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     outputs:
       areas: ${{ steps.policy.outputs.areas }}
       area_labels: ${{ steps.policy.outputs.area_labels }}
@@ -54,7 +54,7 @@ jobs:
     name: desktop-checks
     needs: change-policy
     if: needs.change-policy.outputs.desktop_checks == 'true'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -78,7 +78,7 @@ jobs:
     name: server-checks
     needs: change-policy
     if: needs.change-policy.outputs.server_checks == 'true'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -98,7 +98,7 @@ jobs:
     name: adapter-checks
     needs: change-policy
     if: needs.change-policy.outputs.adapter_checks == 'true'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -119,7 +119,7 @@ jobs:
     name: desktop-native-checks
     needs: change-policy
     if: needs.change-policy.outputs.desktop_native_checks == 'true'
-    runs-on: ubuntu-22.04
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -166,7 +166,7 @@ jobs:
     name: docs-checks
     needs: change-policy
     if: needs.change-policy.outputs.docs_checks == 'true'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
