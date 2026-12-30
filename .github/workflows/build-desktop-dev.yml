@@ -56,7 +56,7 @@ jobs:
       fail-fast: false
       matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
 
-    runs-on: ${{ matrix.platform == 'ubuntu-latest' && vars.CI_LINUX_RUNNER || matrix.platform == 'ubuntu-22.04' && vars.CI_LINUX_RUNNER && 'blacksmith-4vcpu-ubuntu-2204' || matrix.platform == 'ubuntu-22.04-arm' && vars.CI_LINUX_RUNNER && 'blacksmith-4vcpu-ubuntu-2204-arm' || matrix.platform }}
+    runs-on: ${{ matrix.platform == 'ubuntu-latest' && vars.CI_LINUX_RUNNER || matrix.platform == 'ubuntu-22.04' && vars.CI_LINUX_RUNNER_2204 || matrix.platform == 'ubuntu-22.04-arm' && vars.CI_LINUX_RUNNER_ARM_2204 || matrix.platform }}
     name: Build (${{ matrix.label }})
 
     steps:
