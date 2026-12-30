@@ -16,7 +16,7 @@ concurrency:
 jobs:
   triage:
     name: label-and-summarize
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Apply deterministic PR labels and summary
         uses: actions/github-script@v7
